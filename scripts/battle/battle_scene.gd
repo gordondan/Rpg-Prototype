@@ -69,6 +69,11 @@ var player_level_labels: Array = []
 # Target selection buttons
 var target_buttons: Array = []
 
+# Per-slot sprite path cache — keyed by TextureRect node reference.
+# Populated on first load so randomised pools (e.g. spark_thief) keep the
+# same sprite for the whole battle instead of re-rolling on every refresh.
+var _sprite_path_cache: Dictionary = {}
+
 # Battle sprite loading
 const SPRITE_PATH_TEMPLATE := "res://assets/sprites/creatures/%s_battle.png"
 # Overrides map creature_id -> sprite path for any creature whose sprite filename
@@ -248,8 +253,14 @@ func _load_creature_sprite(target: TextureRect, creature_id: String) -> void:
 
 	var path: String
 	if creature_id in SPRITE_RANDOM_POOLS:
-		var pool: Array = SPRITE_RANDOM_POOLS[creature_id]
-		path = pool[randi() % pool.size()]
+		# Use the cached path if we already picked one for this slot this battle,
+		# so the sprite doesn't re-roll on every HP update or stat refresh.
+		if _sprite_path_cache.has(target):
+			path = _sprite_path_cache[target]
+		else:
+			var pool: Array = SPRITE_RANDOM_POOLS[creature_id]
+			path = pool[randi() % pool.size()]
+			_sprite_path_cache[target] = path
 	elif creature_id in SPRITE_OVERRIDES:
 		path = SPRITE_OVERRIDES[creature_id]
 	else:
