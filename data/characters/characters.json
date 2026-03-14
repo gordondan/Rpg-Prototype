@@ -1,7 +1,7 @@
 {
   "rowan": {
     "name": "Rowan",
-    "npc_sprite": "res://assets/sprites/npcs/male elf no weapons.png",
+    "npc_sprite": "res://assets/sprites/npcs/male_elf_overworld.png",
     "dialogues": {
       "rowan": {
         "lines": [
@@ -53,7 +53,7 @@
   },
   "hedge_witch": {
     "name": "Hedge Witch",
-    "npc_sprite": "res://assets/sprites/npcs/female elf no weapons.png",
+    "npc_sprite": "res://assets/sprites/npcs/female_elf_no_weapons_overworld.png",
     "dialogues": {
       "hedge_witch": {
         "lines": [
