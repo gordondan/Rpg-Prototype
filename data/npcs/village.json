@@ -1,5 +1,29 @@
 [
   {
+    "name": "Rowan",
+    "dialogue_id": "rowan",
+    "tile_x": 16,
+    "tile_y": 4
+  },
+  {
+    "name": "Militia Trainer",
+    "dialogue_id": "militia_trainer",
+    "tile_x": 7,
+    "tile_y": 20
+  },
+  {
+    "name": "Hedge Witch",
+    "dialogue_id": "hedge_witch",
+    "tile_x": 28,
+    "tile_y": 14
+  },
+  {
+    "name": "Creature Handler",
+    "dialogue_id": "creature_handler",
+    "tile_x": 14,
+    "tile_y": 24
+  },
+  {
     "name": "Village Guard",
     "dialogue_id": "village_guard",
     "tile_x": 19,

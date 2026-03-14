@@ -1,4 +1,100 @@
 {
+  "rowan": {
+    "name": "Rowan",
+    "npc_sprite": "res://assets/sprites/npcs/male elf no weapons.png",
+    "dialogues": {
+      "rowan": {
+        "lines": [
+          {
+            "text": "First time in the village? Let me get you up to speed.",
+            "speaker": "Rowan"
+          },
+          {
+            "text": "Use the arrow keys — or WASD — to move around. Walk up to anyone and press Z or Space to talk.",
+            "speaker": "Rowan"
+          },
+          {
+            "text": "Press Escape to open your hub menu. That's where you check your team, manage items, and save your progress.",
+            "speaker": "Rowan"
+          },
+          {
+            "text": "The road south leads into wilder territory. Stick to the village paths until you're ready.",
+            "speaker": "Rowan"
+          }
+        ]
+      }
+    }
+  },
+  "militia_trainer": {
+    "name": "Militia Trainer",
+    "npc_sprite": "res://assets/sprites/npcs/town_guard.png",
+    "dialogues": {
+      "militia_trainer": {
+        "lines": [
+          {
+            "text": "You want to survive out there? Then you'd better understand how a fight works.",
+            "speaker": "Militia Trainer"
+          },
+          {
+            "text": "When a battle starts, pick a move. Each move costs PP — run out and you can't use it anymore, so manage your supply.",
+            "speaker": "Militia Trainer"
+          },
+          {
+            "text": "Your creature faints when its HP hits zero. So does the enemy's. Keep yours healthy and hit hard.",
+            "speaker": "Militia Trainer"
+          },
+          {
+            "text": "The tavern keeper can patch your team up for 25 gold if things get rough.",
+            "speaker": "Militia Trainer"
+          }
+        ]
+      }
+    }
+  },
+  "hedge_witch": {
+    "name": "Hedge Witch",
+    "npc_sprite": "res://assets/sprites/npcs/female elf no weapons.png",
+    "dialogues": {
+      "hedge_witch": {
+        "lines": [
+          {
+            "text": "You'll get nowhere in a fight without knowing your elements.",
+            "speaker": "Hedge Witch"
+          },
+          {
+            "text": "Fire burns through nature. Water douses fire. Earth swallows lightning. A type advantage deals double damage.",
+            "speaker": "Hedge Witch"
+          },
+          {
+            "text": "Check your move's type before you use it. Hitting a weakness can turn a losing fight around in one strike.",
+            "speaker": "Hedge Witch"
+          }
+        ]
+      }
+    }
+  },
+  "creature_handler": {
+    "name": "Creature Handler",
+    "npc_sprite": "res://assets/sprites/npcs/aqua_monk_overworld.png",
+    "dialogues": {
+      "creature_handler": {
+        "lines": [
+          {
+            "text": "Not every creature you meet wants to fight you to the death. Some can be convinced to join your cause.",
+            "speaker": "Creature Handler"
+          },
+          {
+            "text": "Some will come along if you simply ask. Others need to see what you're made of first — beat them in battle, then talk again.",
+            "speaker": "Creature Handler"
+          },
+          {
+            "text": "You can keep up to three in your active party. Open the hub menu to see who's with you.",
+            "speaker": "Creature Handler"
+          }
+        ]
+      }
+    }
+  },
   "mischievous_fairy": {
     "name": "Mischievous Fairy",
     "npc_sprite": "res://assets/sprites/npcs/mischievous_fairy_overworld.png",
