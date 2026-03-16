@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Grix",
+    "dialogue_id": "grix",
+    "tile_x": 19,
+    "tile_y": 53,
+    "hide_if_flag": "grix_defeated",
+    "is_rival": true,
+    "rival_party": [
+      { "creature_id": "goblin",    "level": 5 },
+      { "creature_id": "giant_bat", "level": 4 },
+      { "creature_id": "giant_bat", "level": 4 }
+    ],
+    "rival_reserves": [
+      { "creature_id": "giant_bat", "level": 3 },
+      { "creature_id": "goblin",    "level": 2 },
+      { "creature_id": "goblin",    "level": 2 }
+    ],
+    "defeated_flag": "grix_defeated",
+    "post_defeat_dialogue_id": "grix_defeated",
+    "disappear_on_defeat": true,
+    "line_of_sight_range": 5
+  }
+]
