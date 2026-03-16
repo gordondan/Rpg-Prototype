@@ -58,7 +58,11 @@
       "Bash(start https://rpg.dagordons.com/monsta-quest)",
       "Bash(where godot:*)",
       "Read(//c/Program Files/**)",
-      "Read(//c/Program Files \\(x86\\)/**)"
+      "Read(//c/Program Files \\(x86\\)/**)",
+      "Bash(git symbolic-ref:*)",
+      "Bash(which godot:*)",
+      "Bash(find /c/Users/tyrel -maxdepth 4 -iname \"godot*.exe\" 2>/dev/null | head -5)",
+      "Bash(\"C:/Users/tyrel/Downloads/Godot/Godot_v4.6.1-stable_win64.exe\" --path \"C:/Users/tyrel/Documents/monster-quest/Rpg-Prototype\" 2>&1)"
     ]
   }
 }

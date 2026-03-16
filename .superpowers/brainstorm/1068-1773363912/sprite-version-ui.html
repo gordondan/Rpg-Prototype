@@ -1,0 +1,98 @@
+<h2>Sprite Version History UI</h2>
+<p class="subtitle">How version history integrates into the creature editor's sprite area</p>
+
+<div class="cards">
+  <!-- Option A: Expandable History Panel -->
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 16px; background: #1a1a2e;">
+      <!-- Mockup of current sprite area with history button -->
+      <div style="display: flex; gap: 16px; align-items: flex-start;">
+        <!-- Overworld sprite box -->
+        <div style="text-align: center;">
+          <div style="width: 80px; height: 80px; background: #2a2a3e; border: 1px solid #444; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 11px;">
+            OW Sprite
+          </div>
+          <div style="font-size: 9px; color: #666; margin-top: 4px;">Overworld</div>
+          <div style="display: flex; gap: 4px; justify-content: center; margin-top: 2px;">
+            <div style="font-size: 10px; color: #888; cursor: pointer;" title="Upload">&#x2191;</div>
+            <div style="font-size: 10px; color: #888; cursor: pointer;" title="Download">&#x2193;</div>
+            <div style="font-size: 10px; color: #d4a843; cursor: pointer; font-weight: bold;" title="History">&#x1f552;</div>
+          </div>
+        </div>
+        <!-- Battle sprite box -->
+        <div style="text-align: center;">
+          <div style="width: 80px; height: 80px; background: #2a2a3e; border: 1px solid #444; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 11px;">
+            Battle Sprite
+          </div>
+          <div style="font-size: 9px; color: #666; margin-top: 4px;">Battle</div>
+          <div style="display: flex; gap: 4px; justify-content: center; margin-top: 2px;">
+            <div style="font-size: 10px; color: #888; cursor: pointer;" title="Upload">&#x2191;</div>
+            <div style="font-size: 10px; color: #888; cursor: pointer;" title="Download">&#x2193;</div>
+            <div style="font-size: 10px; color: #d4a843; cursor: pointer; font-weight: bold;" title="History">&#x1f552;</div>
+          </div>
+        </div>
+      </div>
+      <!-- Expanded history panel below -->
+      <div style="margin-top: 12px; padding: 10px; background: #222238; border: 1px solid #444; border-radius: 8px;">
+        <div style="font-size: 11px; color: #d4a843; margin-bottom: 8px; font-weight: bold;">Battle Sprite History</div>
+        <div style="display: flex; gap: 8px; overflow-x: auto;">
+          <div style="text-align: center; flex-shrink: 0;">
+            <div style="width: 56px; height: 56px; background: #3a3a4e; border: 2px solid #d4a843; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #d4a843; font-size: 9px;">Current</div>
+            <div style="font-size: 8px; color: #888; margin-top: 2px;">Mar 10</div>
+          </div>
+          <div style="text-align: center; flex-shrink: 0;">
+            <div style="width: 56px; height: 56px; background: #3a3a4e; border: 1px solid #555; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 9px;">v2</div>
+            <div style="font-size: 8px; color: #888; margin-top: 2px;">Mar 8</div>
+            <div style="font-size: 8px; color: #d4a843; cursor: pointer; margin-top: 1px;">Restore</div>
+          </div>
+          <div style="text-align: center; flex-shrink: 0;">
+            <div style="width: 56px; height: 56px; background: #3a3a4e; border: 1px solid #555; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 9px;">v1</div>
+            <div style="font-size: 8px; color: #888; margin-top: 2px;">Mar 5</div>
+            <div style="font-size: 8px; color: #d4a843; cursor: pointer; margin-top: 1px;">Restore</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A: Inline Expandable Panel</h3>
+      <p>A clock icon added next to upload/download. Clicking it expands a horizontal scrollable strip of past versions below the sprites. Each thumbnail shows the date and a "Restore" link. Compact and stays in context.</p>
+    </div>
+  </div>
+
+  <!-- Option B: Modal/Dialog Gallery -->
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 16px; background: #1a1a2e;">
+      <!-- Mockup of modal overlay -->
+      <div style="background: #0008; padding: 16px; border-radius: 12px; border: 1px solid #555;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+          <div style="font-size: 13px; color: #d4a843; font-weight: bold;">Sprite History — flame_squire (Battle)</div>
+          <div style="color: #888; cursor: pointer; font-size: 16px;">&#x2715;</div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+          <div style="text-align: center; padding: 8px; background: #2a2a3e; border: 2px solid #d4a843; border-radius: 8px;">
+            <div style="width: 100%; aspect-ratio: 1; background: #3a3a4e; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #d4a843; font-size: 10px;">Current</div>
+            <div style="font-size: 9px; color: #ccc; margin-top: 4px;">Mar 10, 2026</div>
+            <div style="font-size: 8px; color: #888;">2:30 PM</div>
+            <div style="font-size: 9px; color: #d4a843; margin-top: 2px;">&#x2713; Active</div>
+          </div>
+          <div style="text-align: center; padding: 8px; background: #2a2a3e; border: 1px solid #555; border-radius: 8px; cursor: pointer;">
+            <div style="width: 100%; aspect-ratio: 1; background: #3a3a4e; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 10px;">v2</div>
+            <div style="font-size: 9px; color: #ccc; margin-top: 4px;">Mar 8, 2026</div>
+            <div style="font-size: 8px; color: #888;">9:15 AM</div>
+            <button style="font-size: 9px; margin-top: 4px; background: #d4a843; color: #1a1a2e; border: none; border-radius: 4px; padding: 2px 8px; cursor: pointer;">Restore</button>
+          </div>
+          <div style="text-align: center; padding: 8px; background: #2a2a3e; border: 1px solid #555; border-radius: 8px; cursor: pointer;">
+            <div style="width: 100%; aspect-ratio: 1; background: #3a3a4e; border-radius: 4px; display: flex; align-items: center; justify-content: center; color: #888; font-size: 10px;">v1</div>
+            <div style="font-size: 9px; color: #ccc; margin-top: 4px;">Mar 5, 2026</div>
+            <div style="font-size: 8px; color: #888;">4:00 PM</div>
+            <button style="font-size: 9px; margin-top: 4px; background: #d4a843; color: #1a1a2e; border: none; border-radius: 4px; padding: 2px 8px; cursor: pointer;">Restore</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B: Modal Gallery Dialog</h3>
+      <p>A clock icon opens a dialog/modal with a grid of all past versions at a larger size. Shows date, time, and a restore button for each. More room for comparison but takes you out of the form.</p>
+    </div>
+  </div>
+</div>
