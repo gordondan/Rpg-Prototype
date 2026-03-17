@@ -31,3 +31,6 @@ web/frontend/node_modules/
 
 # Editor metadata
 data/characters/view_order.json
+
+# Superpowers brainstorm sessions
+.superpowers/
