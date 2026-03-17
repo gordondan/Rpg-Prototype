@@ -341,7 +341,8 @@
           }
         ]
       }
-    }
+    },
+    "npc_sprite": "res://assets/sprites/npcs/aqua_monk_overworld.png"
   },
   "village_guard": {
     "name": "Village Guard",

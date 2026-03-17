@@ -38,3 +38,7 @@ data/characters/view_order.json
 # LDtk backup files
 *.ldtk.bak
 maps/backup/
+
+# Environment secrets
+.env
+web/.env
