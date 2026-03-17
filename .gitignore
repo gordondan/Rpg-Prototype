@@ -34,3 +34,7 @@ data/characters/view_order.json
 
 # Superpowers brainstorm sessions
 .superpowers/
+
+# LDtk backup files
+*.ldtk.bak
+maps/backup/

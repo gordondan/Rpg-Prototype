@@ -1,2 +1,6 @@
 # Normalize all text files to LF on checkout
 * text=auto eol=lf
+
+# LDtk files — JSON for better GitHub diffs
+*.ldtk linguist-language=JSON
+*.ldtkl linguist-language=JSON
